@@ -1,5 +1,21 @@
 window.AMSA_EVENTS = [
   {
+    "title": "Wound Care Event with ORN",
+    "type": "Workshop & Volunteering",
+    "date": "December 1, 2026",
+    "endDate": "2026-12-01",
+    "time": "6:00 PM - 7:30 PM EST",
+    "location": "Silver Room 104",
+    "registrationUrl": "https://engage.nyu.edu/event/12988626",
+    "description": "Learn practical first aid for common drug-related wounds in a hands-on session on street medicine. A guest lecturer affiliated with Columbia's New York State Psychiatric Institute will also discuss ways to volunteer in street medicine.",
+    "tags": [
+      "First aid",
+      "Street medicine",
+      "Volunteering"
+    ],
+    "id": "wound-care-orn-2026-12-01"
+  },
+  {
     "title": "Big/Little Event",
     "type": "Mentorship",
     "date": "October 27, 2026",
